@@ -151,7 +151,7 @@ def train_model():
         'feature_names': list(X.columns)
     }
     
-    save_path = os.path.join('models', 'xgboost_model.pkl')
+    save_path = os.path.join('models', 'model.pkl')
     joblib.dump(artifacts, save_path)
     print(f"\nAll strategies optimized via GridSearchCV and saved to {save_path}")
 
